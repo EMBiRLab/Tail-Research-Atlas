@@ -196,6 +196,9 @@
   ];
 
   global.BID = global.BID || {};
+  // Verified authors' classifications count this many times.
+  // Keep in step with supabase/authors.sql.
+  global.BID.AUTHOR_WEIGHT = 3;
   global.BID.AXES = AXES;
   global.BID.CATEGORIES = CATEGORIES;
   global.BID.CATEGORY_BY_ID = CATEGORY_BY_ID;
